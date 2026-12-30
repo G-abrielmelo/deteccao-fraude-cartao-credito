@@ -98,4 +98,4 @@ O principal aprendizado foi que, em um problema desbalanceado, a escolha da mét
 
 ## Como executar
 
-Abra o notebook `deteccao-fraude-cartao-credito.ipynb` no Google Colab e execute as células em ordem. O dataset é carregado pelo link fornecido no desafio; o arquivo CSV não faz parte deste repositório.
+Abra o notebook `deteccao_fraude_cartao_credito.ipynb` no Google Colab e execute as células em ordem. O dataset é carregado pelo link fornecido no desafio; o arquivo CSV não faz parte deste repositório.
